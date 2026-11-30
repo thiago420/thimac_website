@@ -117,15 +117,19 @@
                 <span class="form_error" id="nameError"></span>
               </div>
               <div class="form_group">
-                <label for="contactPhone" class="form_label">Telefone</label>
+                <label for="contactPhone" class="form_label"
+                  >Telefone <span class="required">*</span></label
+                >
                 <input
                   type="tel"
                   id="contactPhone"
                   name="telefone"
                   class="form_input"
                   placeholder="(48) 90000-0000"
+                  required
                   autocomplete="tel"
                 />
+                <span class="form_error" id="phoneError"></span>
               </div>
               <div class="form_group">
                 <label for="contactSubject" class="form_label"
@@ -240,9 +244,11 @@
       initContactForm(
         "contactForm",
         "contactName",
+        "contactPhone",
         "contactSubject",
         "contactMessage",
         "nameError",
+        "phoneError",
         "subjectError",
         "messageError",
       );

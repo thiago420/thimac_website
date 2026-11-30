@@ -326,9 +326,11 @@
   window.initContactForm = function (
     formId,
     nameId,
+    phoneId,
     subjectId,
     messageId,
     nameErrId,
+    phoneErrId,
     subjectErrId,
     messageErrId,
   ) {
@@ -360,24 +362,34 @@
       e.preventDefault();
 
       var nameInput = getEl(nameId);
+      var phoneInput = getEl(phoneId);
       var subjectInput = getEl(subjectId);
       var messageInput = getEl(messageId);
       var nameErr = getEl(nameErrId);
+      var phoneErr = getEl(phoneErrId);
       var subjectErr = getEl(subjectErrId);
       var messageErr = getEl(messageErrId);
 
       var valid = true;
 
       clearError(nameErr);
+      clearError(phoneErr);
       clearError(subjectErr);
       clearError(messageErr);
       markInvalid(nameInput, false);
+      markInvalid(phoneInput, false);
       markInvalid(subjectInput, false);
       markInvalid(messageInput, false);
 
       if (!nameInput || nameInput.value.trim().length < 3) {
         showError(nameErr, "Por favor, informe seu nome completo.");
         markInvalid(nameInput, true);
+        valid = false;
+      }
+
+      if (!phoneInput || phoneInput.value.trim().length < 8) {
+        showError(phoneErr, "Por favor, informe seu telefone.");
+        markInvalid(phoneInput, true);
         valid = false;
       }
 
@@ -394,6 +406,8 @@
       }
 
       if (!valid) return;
+
+      form.reset();
 
       var whatsappMessage =
         "Olá! Gostaria de entrar em contato.\n\n" +
