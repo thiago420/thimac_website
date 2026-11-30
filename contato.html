@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Entre em contato com a Thimac Materiais de Construção."
+    />
+    <meta name="keywords" content="contato, orçamento, ferramentas, Thimac" />
+    <meta name="author" content="Thimac Materiais de Construção" />
+    <meta
+      property="og:title"
+      content="Contato - Thimac Materiais de Construção"
+    />
+    <meta
+      property="og:description"
+      content="Entre em contato com a Thimac Materiais de Construção."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="imagens/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Contato - Thimac Materiais de Construção</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header_inner">
+        <a href="index.html" class="logo">
+          <img src="imagens/logo.jpg" alt="Thimac" class="logo_img" />
+          <span>Thimac</span>
+        </a>
+        <nav class="nav">
+          <a href="index.html" class="nav_link">Início</a>
+          <a href="catalogo.html" class="nav_link">Catálogo</a>
+          <a href="contato.html" class="nav_link nav_link_active">Contato</a>
+        </nav>
+        <button class="nav_toggle" id="navToggle" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page_banner">
+        <div class="container">
+          <h1 class="page_banner_title">Fale Conosco</h1>
+          <p class="page_banner_sub">
+            Envie sua mensagem e retornaremos em breve.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact_section">
+        <div class="container contact_layout">
+          <div class="contact_info">
+            <h2 class="contact_info_title">Informações de contato</h2>
+            <ul class="contact_info_list">
+              <li class="contact_info_item">
+                <div>
+                  <strong>Endereço</strong>
+                  <p>Rua Aristiliano Ramos, 170 - Centro, Orleans - SC</p>
+                </div>
+              </li>
+              <li class="contact_info_item">
+                <div>
+                  <strong>Telefone</strong>
+                  <p>
+                    <a href="https://wa.me/554834660534" target="_blank"
+                      >(48) 3466-0534</a
+                    >
+                  </p>
+                </div>
+              </li>
+              <li class="contact_info_item">
+                <div>
+                  <strong>Horário</strong>
+                  <p>Seg a Sex: 07:30h às 18:30h</p>
+                  <p>Sab: 08:00h às 12:00h</p>
+                </div>
+              </li>
+            </ul>
+            <div class="contact_info_map map_wrap">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3511.0459952246256!2d-49.290037000000005!3d-28.357459!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95210931472d3779%3A0x4c5ac50165e591fe!2sThimac%20Materiais%20de%20Constru%C3%A7%C3%A3o!5e0!3m2!1spt-BR!2sbr!4v1796041650820!5m2!1spt-BR!2sbr"
+                width="100%"
+                height="100%"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Endereço da Loja"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="contact_form_wrap">
+            <form class="contact_form" id="contactForm" novalidate>
+              <div class="form_group">
+                <label for="contactName" class="form_label"
+                  >Nome completo <span class="required">*</span></label
+                >
+                <input
+                  type="text"
+                  id="contactName"
+                  name="nome"
+                  class="form_input"
+                  placeholder="Seu nome"
+                  required
+                  autocomplete="name"
+                />
+                <span class="form_error" id="nameError"></span>
+              </div>
+              <div class="form_group">
+                <label for="contactPhone" class="form_label">Telefone</label>
+                <input
+                  type="tel"
+                  id="contactPhone"
+                  name="telefone"
+                  class="form_input"
+                  placeholder="(48) 90000-0000"
+                  autocomplete="tel"
+                />
+              </div>
+              <div class="form_group">
+                <label for="contactSubject" class="form_label"
+                  >Assunto <span class="required">*</span></label
+                >
+                <select
+                  id="contactSubject"
+                  name="assunto"
+                  class="form_input select_input"
+                  required
+                >
+                  <option value="">Selecione um assunto</option>
+                  <option value="orcamento">Orçamento</option>
+                  <option value="suporte">Suporte técnico</option>
+                  <option value="garantia">Garantia</option>
+                  <option value="outro">Outro</option>
+                </select>
+                <span class="form_error" id="subjectError"></span>
+              </div>
+              <div class="form_group">
+                <label for="contactMessage" class="form_label"
+                  >Mensagem <span class="required">*</span></label
+                >
+                <textarea
+                  id="contactMessage"
+                  name="mensagem"
+                  class="form_input form_textarea"
+                  rows="5"
+                  placeholder="Descreva sua necessidade..."
+                  required
+                ></textarea>
+                <span class="form_error" id="messageError"></span>
+              </div>
+              <button type="submit" class="btn btn_primary btn_full btn_form">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-whatsapp"
+                >
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+                  <path
+                    d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"
+                  /></svg
+                >Enviar Mensagem
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer_grid">
+        <div class="footer_col">
+          <a href="index.html" class="logo logo_footer">
+            <img src="imagens/logo.jpg" alt="Thimac" class="logo_img" />
+            <span>Thimac</span>
+          </a>
+          <p class="footer_desc">
+            Somos uma loja especializada em materiais de construção há mais de
+            30 anos no mercado.
+          </p>
+        </div>
+
+        <div class="footer_col">
+          <h4 class="footer_title">Navegação</h4>
+          <nav class="footer_nav">
+            <a href="index.html">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="contato.html">Contato</a>
+          </nav>
+        </div>
+
+        <div class="footer_col">
+          <h4 class="footer_title">Atendimento</h4>
+          <ul class="footer_info">
+            <li>Rua Aristiliano Ramos, 170 - Centro, Orleans - SC</li>
+            <li>(48) 3466-0534</li>
+            <li>Seg a Sex: 07:30h às 18:30h, Sab: 08:00h às 12:00h</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer_bottom">
+        <p class="footer_copy">
+          &copy; 2026 Thimac Comercio de Materiais de Construcao LTDA. Todos os
+          direitos reservados.
+        </p>
+        <p class="footer_copy">CNPJ: 83.138.164/0001-07</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      initContactForm(
+        "contactForm",
+        "contactName",
+        "contactSubject",
+        "contactMessage",
+        "nameError",
+        "subjectError",
+        "messageError",
+      );
+    </script>
+  </body>
+</html>

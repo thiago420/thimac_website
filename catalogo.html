@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Catálogo completo da Thimac Materiais de Construção."
+    />
+    <meta
+      name="keywords"
+      content="catálogo, ferramentas, parafusadeira, furadeira, profissional"
+    />
+    <meta name="author" content="Thimac Materiais de Construção" />
+    <meta
+      property="og:title"
+      content="Catálogo - Thimac Materiais de Construção"
+    />
+    <meta
+      property="og:description"
+      content="Catálogo completo da Thimac Materiais de Construção."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="imagens/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Catálogo - Thimac Materiais de Construção</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header_inner">
+        <a href="index.html" class="logo">
+          <img src="imagens/logo.jpg" alt="Thimac" class="logo_img" />
+          <span>Thimac</span>
+        </a>
+        <nav class="nav">
+          <a href="index.html" class="nav_link">Início</a>
+          <a href="catalogo.html" class="nav_link nav_link_active">Catálogo</a>
+          <a href="contato.html" class="nav_link">Contato</a>
+        </nav>
+        <button class="nav_toggle" id="navToggle" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page_banner">
+        <div class="container">
+          <h1 class="page_banner_title">Catálogo de Produtos</h1>
+          <p class="page_banner_sub">
+            Encontre a ferramenta certa para o seu trabalho.
+          </p>
+        </div>
+      </section>
+
+      <section class="catalog_section">
+        <div class="container">
+          <div class="catalog_toolbar">
+            <div class="search_wrap">
+              <input
+                type="text"
+                id="searchInput"
+                class="search_input"
+                placeholder="Buscar produto..."
+                aria-label="Buscar produto"
+              />
+            </div>
+            <div class="filter_wrap">
+              <label for="sortSelect" class="sr-only">Ordenar</label>
+              <select id="sortSelect" class="select_input">
+                <option value="default">Ordenar por: Padrão</option>
+                <option value="az">Nome A–Z</option>
+                <option value="za">Nome Z–A</option>
+              </select>
+            </div>
+          </div>
+          <p class="catalog_count" id="catalogCount"></p>
+          <div class="products_grid" id="catalogGrid"></div>
+          <p class="empty_msg" id="emptyMsg" hidden>
+            Nenhum produto encontrado.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer_grid">
+        <div class="footer_col">
+          <a href="index.html" class="logo logo_footer">
+            <img src="imagens/logo.jpg" alt="Thimac" class="logo_img" />
+            <span>Thimac</span>
+          </a>
+          <p class="footer_desc">
+            Somos uma loja especializada em materiais de construção há mais de
+            30 anos no mercado.
+          </p>
+        </div>
+
+        <div class="footer_col">
+          <h4 class="footer_title">Navegação</h4>
+          <nav class="footer_nav">
+            <a href="index.html">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="contato.html">Contato</a>
+          </nav>
+        </div>
+
+        <div class="footer_col">
+          <h4 class="footer_title">Atendimento</h4>
+          <ul class="footer_info">
+            <li>Rua Aristiliano Ramos, 170 - Centro, Orleans - SC</li>
+            <li>(48) 3466-0534</li>
+            <li>Seg a Sex: 07:30h às 18:30h, Sab: 08:00h às 12:00h</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer_bottom">
+        <p class="footer_copy">
+          &copy; 2026 Thimac Comercio de Materiais de Construcao LTDA. Todos os
+          direitos reservados.
+        </p>
+        <p class="footer_copy">CNPJ: 83.138.164/0001-07</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      loadCatalog(
+        "catalogGrid",
+        "searchInput",
+        "sortSelect",
+        "catalogCount",
+        "emptyMsg",
+      );
+    </script>
+  </body>
+</html>
